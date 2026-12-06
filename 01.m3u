@@ -1313,7 +1313,7 @@ https://trt.daioncdn.net/trt-1/master.m3u8?app=clean
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23593336ed61
 #EXTINF:-1 tvg-logo="https://i.ibb.co/s9mVqWH/kanald.png",KANAL D
 http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
-#EXTINF:0 tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0", referer="https://www.nowtv.com.tr/", origin="https://www.nowtv.com.tr",NOW
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png",NOW
 https://nowtv-live-ad.ercdn.net/nowtv/playlist.m3u8?st=0YW1Ku7sKDY24wn4RZDcxg&e=1796569017
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png",NOW
 https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/26-3/nowtv2.m3u8
