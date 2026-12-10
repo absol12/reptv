@@ -265,9 +265,9 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/mis
 https://amg01796-amg01796c37-amgplt0011.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01796-amg01796c37-amgplt0011/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GfT1q1Dm/nrjj.jpg" user-agent="Mozilla/5.0" referer="https://www.nrj.be/",NRJ BE
 https://tv.ngroup.be/live/ngrp:nrj_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png" user-agent="Mozilla/5.0",NRJ HITS
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",NRJ HITS
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nrj-hits.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/zHn5Gf6X/nostubes.jpg",NOSTALJIE TUBES
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zHn5Gf6X/nostubes.jpg",NOSTALGIE TUBES
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nostalgie-tubes.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sdFK5T1d/mouv.png",LE MOUV'
 https://raw.githubusercontent.com/SebTV-prod/streams/refs/heads/main/ressources/dm/py/hls/mouv.m3u8
@@ -4813,11 +4813,3 @@ https://jmp2.uk/stvp-DEAH3904006A
 https://jmp2.uk/stvp-DE340000678
 #EXTINF:-1,Empty 01
 http://indisponible
-#EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png",NRJ HITS
-https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nrj-hits.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png" user-agent="Mozilla/5.0",NRJ HITS
-https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nrj-hits.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)",NRJ HITS
-https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nrj-hits.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",NRJ HITS
-https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nrj-hits.m3u8
