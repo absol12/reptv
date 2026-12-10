@@ -268,7 +268,7 @@ https://tv.ngroup.be/live/ngrp:nrj_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/CT2sJDy/nrjhitstv.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",NRJ HITS
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nrj-hits.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zHn5Gf6X/nostubes.jpg",NOSTALGIE TUBES
-https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/nrj/tv/nostalgie-tubes.m3u8
+https://amg14552-amg14552c1-amgplt1044.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14552-amg14552c1-amgplt1044/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sdFK5T1d/mouv.png",LE MOUV'
 https://raw.githubusercontent.com/SebTV-prod/streams/refs/heads/main/ressources/dm/py/hls/mouv.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BPzb19X/melody.png",ÉMOTION BY MÉLODY
